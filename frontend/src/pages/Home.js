@@ -20,7 +20,7 @@ const Home = () => {
 
 				<iframe className="spotify-box"
 					data-testid="embed-iframe"
-					src="https://open.spotify.com/embed/album/0m1EXcI0GhqHMQXSfqhv5M?utm_source=generator&si=13494647b7e344df&theme=1"
+					src="https://open.spotify.com/embed/album/0kwNV4xFigQXGVeQJuBW08?utm_source=generator&si=13494647b7e344df&theme=1"
 					height="552"
 					frameBorder="0"
 					allowfullscreen=""
